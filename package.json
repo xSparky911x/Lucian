@@ -1,0 +1,33 @@
+{
+  "name": "spark",
+  "version": "1.0.0",
+  "description": "Spark — an unofficial desktop client for Muse on Linux. Not affiliated with Meta.",
+  "main": "main.js",
+  "author": "Don Sopher (Sparky911)",
+  "license": "MIT",
+  "desktopName": "spark.desktop",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --linux AppImage"
+  },
+  "devDependencies": {
+    "electron": "^39.2.7",
+    "electron-builder": "^26.0.12"
+  },
+  "build": {
+    "appId": "com.sparky911.spark",
+    "productName": "Spark",
+    "linux": {
+      "target": ["AppImage"],
+      "category": "Utility",
+      "icon": "icon.png",
+      "desktop": {
+        "entry": {
+          "Name": "Spark",
+          "Comment": "Unofficial desktop client for Muse on Linux"
+        }
+      },
+      "syncDesktopName": true
+    }
+  }
+}
