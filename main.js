@@ -22,7 +22,7 @@ function createWindow() {
   win = new BrowserWindow({
     width: 1280,
     height: 860,
-    title: 'Spark',
+    title: 'Lucian',
     autoHideMenuBar: true,
     icon: path.join(__dirname, 'icon.png'),
     webPreferences: {
@@ -69,9 +69,9 @@ function createWindow() {
 function createTray() {
   const icon = nativeImage.createFromPath(path.join(__dirname, 'icon.png'));
   tray = new Tray(icon.resize({ width: 22, height: 22 }));
-  tray.setToolTip('Spark');
+  tray.setToolTip('Lucian');
   tray.setContextMenu(Menu.buildFromTemplate([
-    { label: 'Show Spark', click: () => { win.show(); win.focus(); } },
+    { label: 'Show Lucian', click: () => { win.show(); win.focus(); } },
     { type: 'separator' },
     { label: 'Quit', click: () => { app.isQuitting = true; app.quit(); } },
   ]));

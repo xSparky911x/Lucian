@@ -1,11 +1,11 @@
 {
-  "name": "spark",
-  "version": "1.0.0",
-  "description": "Spark — an unofficial desktop client for Muse on Linux. Not affiliated with Meta.",
+  "name": "lucian",
+  "version": "1.1.0",
+  "description": "Lucian \u2014 an unofficial Linux desktop client for Muse. Not affiliated with Meta.",
   "main": "main.js",
   "author": "Don Sopher (Sparky911)",
   "license": "MIT",
-  "desktopName": "spark.desktop",
+  "desktopName": "lucian.desktop",
   "scripts": {
     "start": "electron .",
     "dist": "electron-builder --linux AppImage"
@@ -15,15 +15,17 @@
     "electron-builder": "^26.0.12"
   },
   "build": {
-    "appId": "com.sparky911.spark",
-    "productName": "Spark",
+    "appId": "com.sparky911.lucian",
+    "productName": "Lucian",
     "linux": {
-      "target": ["AppImage"],
+      "target": [
+        "AppImage"
+      ],
       "category": "Utility",
       "icon": "icon.png",
       "desktop": {
         "entry": {
-          "Name": "Spark",
+          "Name": "Lucian",
           "Comment": "Unofficial desktop client for Muse on Linux"
         }
       },
