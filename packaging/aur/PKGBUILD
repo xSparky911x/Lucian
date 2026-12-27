@@ -8,10 +8,10 @@ url="https://github.com/xSparky911x/lucian"
 license=('MIT')
 depends=('electron')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
-sha256sums=('SKIP')
+sha256sums=('13cf8bfbe624649201bb4fe41970cc326791c807f2639bb9778c688255c63e2f')
 
 package() {
-  cd "$srcdir/$pkgname-$pkgver"
+  cd "$srcdir/Lucian-$pkgver"
 
   install -Dm644 main.js "$pkgdir/usr/lib/$pkgname/main.js"
   install -Dm644 package.json "$pkgdir/usr/lib/$pkgname/package.json"
