@@ -1,0 +1,37 @@
+# Maintainer: Don Sopher <xSparky911x at users dot noreply dot github dot com>
+pkgname=lucian
+pkgver=1.2.0
+pkgrel=1
+pkgdesc="Unofficial Linux desktop client for Muse"
+arch=('any')
+url="https://github.com/xSparky911x/lucian"
+license=('MIT')
+depends=('electron')
+source=("$pkgname-$pkgver.tar.gz::$url/archive/refs/tags/v$pkgver.tar.gz")
+sha256sums=('SKIP')
+
+package() {
+  cd "$srcdir/$pkgname-$pkgver"
+
+  install -Dm644 main.js "$pkgdir/usr/lib/$pkgname/main.js"
+  install -Dm644 package.json "$pkgdir/usr/lib/$pkgname/package.json"
+  install -Dm644 icon.png "$pkgdir/usr/lib/$pkgname/icon.png"
+  install -Dm644 LICENSE "$pkgdir/usr/share/licenses/$pkgname/LICENSE"
+  install -Dm644 icon.png "$pkgdir/usr/share/icons/hicolor/512x512/apps/$pkgname.png"
+
+  install -Dm755 /dev/stdin "$pkgdir/usr/bin/$pkgname" <<'EOS'
+#!/bin/sh
+exec electron /usr/lib/lucian "$@"
+EOS
+
+  install -Dm644 /dev/stdin "$pkgdir/usr/share/applications/$pkgname.desktop" <<'EOS'
+[Desktop Entry]
+Name=Lucian
+Comment=Unofficial Linux desktop client for Muse
+Exec=lucian
+Icon=lucian
+Type=Application
+Categories=Utility;Network;
+StartupWMClass=lucian
+EOS
+}
