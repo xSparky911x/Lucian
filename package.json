@@ -19,9 +19,11 @@
     "productName": "Lucian",
     "linux": {
       "target": [
-        "AppImage"
+        "AppImage",
+        "deb",
+        "rpm"
       ],
-      "category": "Utility",
+      "category": "Utility;Network",
       "icon": "icon.png",
       "desktop": {
         "entry": {
@@ -29,7 +31,8 @@
           "Comment": "Unofficial desktop client for Muse on Linux"
         }
       },
-      "syncDesktopName": true
+      "syncDesktopName": true,
+      "maintainer": "Don Sopher"
     }
   }
 }
