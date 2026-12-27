@@ -1,6 +1,6 @@
 {
   "name": "lucian",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "description": "Lucian \u2014 an unofficial Linux desktop client for Muse. Not affiliated with Meta.",
   "main": "main.js",
   "author": "Don Sopher (Sparky911)",

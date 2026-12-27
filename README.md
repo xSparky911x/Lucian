@@ -15,6 +15,8 @@ a thought hits, instead of hunting for a browser tab:
 
 - Dedicated window with its own icon — no browser chrome
 - System tray icon; closing the window hides Lucian to the tray
+- The fox's bulb is lit while Lucian is open or Muse wants your
+  attention, and dark while he is just waiting in the tray
 - Persistent login — sign in once
 - Single instance — launching again focuses the existing window
 - Right-click copy/paste menu
@@ -28,11 +30,11 @@ name was already taken — including by Meta.)
 
 ## Install
 
-Download `Lucian-1.1.0.AppImage` from the
+Download `Lucian-1.2.0.AppImage` from the
 [Releases](../../releases) page, then:
 
-    chmod +x Lucian-1.1.0.AppImage
-    ./Lucian-1.1.0.AppImage
+    chmod +x Lucian-1.2.0.AppImage
+    ./Lucian-1.2.0.AppImage
 
 That's it — no installation, no dependencies. For app-menu integration, use
 [AppImageLauncher](https://github.com/TheAssassin/AppImageLauncher) or
